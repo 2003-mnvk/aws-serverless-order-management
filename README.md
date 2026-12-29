@@ -1,2 +1,69 @@
-# aws-serverless-order-management
-Serverless Order Management System using AWS
+# AWS Serverless Order Management System
+
+## Project Overview
+A serverless order management application built using AWS services. It provides APIs for managing users and orders, stores order data in DynamoDB, uploads documents to S3, and supports event-driven processing.
+
+## Architecture
+
+API Client → API Gateway → AWS Lambda → DynamoDB
+
+Additional integrations:
+- Amazon S3 — Document storage
+- Amazon EventBridge — Event publishing and routing
+- Amazon SQS — Asynchronous message delivery
+- Amazon SNS — Notifications
+- Amazon CloudWatch — Logs, monitoring and alarms
+- AWS IAM — Access control
+- GitHub Actions — CI/CD workflow testing
+
+## AWS Services Used
+
+| Service | Purpose |
+|---|---|
+| API Gateway | HTTP API endpoints |
+| Lambda | Serverless business logic |
+| DynamoDB | Users and orders database |
+| S3 | Document storage |
+| EventBridge | Event-driven architecture |
+| SQS | Message queuing |
+| SNS | Notifications |
+| CloudWatch | Monitoring and logging |
+| IAM | Permissions and security |
+| GitHub Actions | Workflow automation |
+
+## Implemented Features
+
+- User CRUD operations
+- Order CRUD operations
+- Email-based user lookup
+- DynamoDB queries and pagination
+- Order event publishing
+- S3 document upload and retrieval
+- EventBridge-to-SQS message delivery
+- CloudWatch logging and alarms
+- SNS notification configuration
+- GitHub Actions manual workflow execution
+
+## Region
+Asia Pacific (Sydney) — ap-southeast-2
+
+## CI/CD Status
+A GitHub Actions workflow was created and manually tested successfully. Automatic AWS Lambda deployment using OIDC remains a planned enhancement.
+
+## Learning Outcomes
+- Serverless application architecture
+- AWS IAM and least-privilege permissions
+- DynamoDB data modelling and querying
+- Event-driven application design
+- Object storage using S3
+- Monitoring using CloudWatch
+- CI/CD fundamentals using GitHub Actions
+
+## Future Improvements
+- Complete automated Lambda deployment
+- Complete EventBridge-to-Lambda processor integration
+- Add automated API tests
+- Implement infrastructure provisioning using CloudFormation
+
+## Author
+AWS Serverless Learning Project
