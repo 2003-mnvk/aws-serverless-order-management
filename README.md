@@ -67,3 +67,6 @@ A GitHub Actions workflow was created and manually tested successfully. Automati
 
 ## Author
 AWS Serverless Learning Project
+
+<img width="2016" height="1456" alt="image" src="https://github.com/user-attachments/assets/e6af654e-a0de-4d7f-9e4f-034ad528457a" />
+
