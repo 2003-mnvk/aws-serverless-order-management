@@ -84,6 +84,7 @@ aws-serverless-order-management/
 │       └── deploy-lambda.yml
 ├── .gitignore
 └── README.md
+```
 
 
 ## Author
