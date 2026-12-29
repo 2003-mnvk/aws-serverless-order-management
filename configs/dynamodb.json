@@ -1,0 +1,5 @@
+{
+  "usersTable": "aws-learning-users",
+  "ordersTable": "aws-learning-orders",
+  "region": "ap-southeast-2"
+}
