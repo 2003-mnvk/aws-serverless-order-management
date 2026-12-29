@@ -7,6 +7,8 @@ A serverless order management application built using AWS services. It provides 
 
 API Client → API Gateway → AWS Lambda → DynamoDB
 
+<img width="2016" height="1456" alt="image" src="https://github.com/user-attachments/assets/e6af654e-a0de-4d7f-9e4f-034ad528457a" />
+
 Additional integrations:
 - Amazon S3 — Document storage
 - Amazon EventBridge — Event publishing and routing
@@ -68,5 +70,5 @@ A GitHub Actions workflow was created and manually tested successfully. Automati
 ## Author
 AWS Serverless Learning Project
 
-<img width="2016" height="1456" alt="image" src="https://github.com/user-attachments/assets/e6af654e-a0de-4d7f-9e4f-034ad528457a" />
+
 
