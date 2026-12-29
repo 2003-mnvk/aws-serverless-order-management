@@ -46,6 +46,32 @@ Additional integrations:
 - SNS notification configuration
 - GitHub Actions manual workflow execution
 
+
+## Local Setup
+
+### Prerequisites
+- Node.js
+- npm
+- AWS account and configured AWS credentials
+
+### Install Lambda Dependencies
+
+Navigate to the Lambda directory:
+
+```bash
+cd lambda
+npm install
+```
+
+### Lambda Configuration
+The Lambda function uses AWS SDK for JavaScript v3 and the following services:
+- DynamoDB
+- Amazon EventBridge
+- Amazon S3
+
+AWS credentials and permissions must be configured securely before running or deploying the function.
+
+
 ## Region
 Asia Pacific (Sydney) — ap-southeast-2
 
