@@ -67,8 +67,34 @@ A GitHub Actions workflow was created and manually tested successfully. Automati
 - Add automated API tests
 - Implement infrastructure provisioning using CloudFormation
 
+## Repository Structure
+
+```text
+aws-serverless-order-management/
+├── lambda/
+│   ├── index.js
+│   └── eventbridge-processor.py
+├── configs/
+│   ├── apigateway.json
+│   └── dynamodb.json
+├── docs/
+│   └── project-summary.md
+├── .github/
+│   └── workflows/
+│       └── deploy-lambda.yml
+├── .gitignore
+└── README.md
+
+
 ## Author
-AWS Serverless Learning Project
+
+**Madda Naga Venkata Karthikeya**
+
+- GitHub: https://github.com/2003-mnvk
+- LinkedIn: https://www.linkedin.com/in/mnvkarthikeya/
+- Project Repository: https://github.com/2003-mnvk/aws-serverless-order-management
+
+*Built as a hands-on AWS cloud learning and portfolio project.*
 
 
 
