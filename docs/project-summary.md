@@ -28,7 +28,7 @@ Build a serverless order management system using AWS managed services.
 - CloudWatch logs and alarm configuration reviewed.
 
 ## Known Limitations
-- EventBridge-to-Lambda processor integration remains incomplete.
+- EventBridge-to-Lambda processor integration verified.
 - Automated GitHub-to-AWS deployment remains incomplete.
 - CloudFormation infrastructure provisioning is a planned enhancement.
 
