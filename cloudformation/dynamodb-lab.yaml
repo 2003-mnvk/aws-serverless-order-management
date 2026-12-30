@@ -1,1 +1,36 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Description: >
+  Beginner CloudFormation lab to create a DynamoDB users table.
+
+Resources:
+  LabUsersTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: aws-learning-cfn-lab-users
+
+      BillingMode: PAY_PER_REQUEST
+
+      AttributeDefinitions:
+        - AttributeName: userId
+          AttributeType: S
+
+      KeySchema:
+        - AttributeName: userId
+          KeyType: HASH
+
+      Tags:
+        - Key: Project
+          Value: AWS-Learning
+        - Key: Environment
+          Value: Lab
+
+Outputs:
+  TableName:
+    Description: Name of the created DynamoDB table
+    Value: !Ref LabUsersTable
+
+  TableArn:
+    Description: ARN of the created DynamoDB table
+    Value: !GetAtt LabUsersTable.Arn
 
