@@ -41,6 +41,7 @@ Additional integrations:
 - DynamoDB queries and pagination
 - Order event publishing
 - S3 document upload and retrieval
+- EventBridge-to-Lambda event processing
 - EventBridge-to-SQS message delivery
 - CloudWatch logging and alarms
 - SNS notification configuration
